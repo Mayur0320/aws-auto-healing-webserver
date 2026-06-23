@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mayur Andhale | AWS Cloud & DevOps Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff9900;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ff9900;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero-content{
+z-index:10;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+background:linear-gradient(90deg,#ff9900,#ffffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero h2{
+font-size:32px;
+margin-top:20px;
+color:#ff9900;
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+color:#ccc;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#ff9900;
+color:#000;
+font-weight:600;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;
+margin-right:10px;
+}
+
+.btn:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px #ff9900;
+}
+
+.btn2{
+background:transparent;
+border:2px solid #ff9900;
+color:#fff;
+}
+
+/* CLOUDS */
+
+.cloud{
+position:absolute;
+color:#ff9900;
+opacity:.08;
+animation:float 20s linear infinite;
+}
+
+.cloud1{
+font-size:180px;
+top:15%;
+left:-10%;
+}
+
+.cloud2{
+font-size:220px;
+bottom:20%;
+right:-10%;
+animation-duration:25s;
+}
+
+@keyframes float{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(200px);
+}
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:60px;
+color:#ff9900;
+}
+
+/* GLASS */
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:35px;
+}
+
+/* ABOUT */
+
+.about p{
+line-height:1.8;
+font-size:18px;
+color:#ccc;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.skill-card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.skill-card:hover{
+transform:translateY(-15px);
+box-shadow:0 0 30px rgba(255,153,0,.4);
+}
+
+.skill-card i{
+font-size:55px;
+color:#ff9900;
+margin-bottom:15px;
+}
+
+.skill-card h3{
+margin-bottom:10px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+transition:.4s;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.project-card:hover{
+transform:translateY(-15px);
+box-shadow:0 0 30px rgba(255,153,0,.4);
+}
+
+.project-card h3{
+color:#ff9900;
+margin-bottom:15px;
+}
+
+/* TIMELINE */
+
+.timeline{
+position:relative;
+padding-left:30px;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:0;
+top:0;
+height:100%;
+width:4px;
+background:#ff9900;
+}
+
+.timeline-item{
+margin-bottom:40px;
+padding-left:30px;
+position:relative;
+}
+
+.timeline-item::before{
+content:"";
+position:absolute;
+left:-10px;
+top:5px;
+width:20px;
+height:20px;
+border-radius:50%;
+background:#ff9900;
+}
+
+.timeline-item h3{
+color:#ff9900;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact i{
+color:#ff9900;
+margin-right:10px;
+}
+
+.socials{
+margin-top:25px;
+}
+
+.socials a{
+font-size:28px;
+margin:0 15px;
+color:#ff9900;
+transition:.4s;
+}
+
+.socials a:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid rgba(255,255,255,.1);
+color:#999;
+}
+
+/* ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:all 1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+nav ul{
+display:none;
+}
+
+.section-title{
+font-size:32px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Mayur</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<i class="fas fa-cloud cloud cloud1"></i>
+<i class="fas fa-cloud cloud cloud2"></i>
+
+<div class="hero-content">
+
+<h1>Mayur Andhale</h1>
+
+<h2>
+<span id="typing"></span>
+</h2>
+
+<p>
+AWS • DevOps • Linux • Networking • Automation
+</p>
+
+<a href="resume.pdf" class="btn">
+<i class="fa-solid fa-download"></i>
+Download Resume
+</a>
+
+<a href="#projects" class="btn btn2">
+View Projects
+</a>
+
+</div>
+
+</section>
+
+<section id="about" class="about reveal">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="glass">
+<p>
+Aspiring AWS Cloud & DevOps Engineer with strong knowledge of AWS, Linux,
+Networking and Automation. Passionate about building scalable cloud
+infrastructure and continuously learning modern DevOps technologies.
+</p>
+</div>
+
+</section>
+
+<section id="skills" class="reveal">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<i class="fab fa-aws"></i>
+<h3>AWS Cloud</h3>
+<p>EC2, IAM, S3, VPC, RDS, CloudWatch</p>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-linux"></i>
+<h3>Linux</h3>
+<p>Ubuntu, CentOS Administration</p>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-docker"></i>
+<h3>Docker</h3>
+<p>Containerization</p>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-git-alt"></i>
+<h3>Git</h3>
+<p>Version Control</p>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-python"></i>
+<h3>Python</h3>
+<p>Automation & Scripting</p>
+</div>
+
+<div class="skill-card">
+<i class="fa-solid fa-network-wired"></i>
+<h3>Networking</h3>
+<p>TCP/IP, DNS, DHCP, Subnetting</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="reveal">
+
+<h2 class="section-title">Cloud Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>AWS Cloud Implementation</h3>
+<p>
+Managed EC2, IAM, S3 and CloudWatch for scalable cloud infrastructure.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Linux Administration</h3>
+<p>
+User management, shell scripting and troubleshooting.
+</p>
+</div>
+
+<div class="project-card">
+<h3>CI/CD Pipeline</h3>
+<p>
+Git, Docker and Jenkins based automated deployment pipeline.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="experience" class="reveal">
+
+<h2 class="section-title">Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Python Full Stack Developer Intern</h3>
+<p>The Kiran Academy</p>
+<p>Jan 2025 – Aug 2025</p>
+</div>
+
+<div class="timeline-item">
+<h3>Machine Learning Intern</h3>
+<p>Global Source Technology</p>
+<p>Dec 2024 – May 2025</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="reveal">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="glass contact">
+
+<p><i class="fa-solid fa-envelope"></i> mayurandhale397@gmail.com</p>
+
+<br>
+
+<p><i class="fa-solid fa-phone"></i> +91 9325422120</p>
+
+<br>
+
+<p><i class="fa-solid fa-location-dot"></i> Nashik, Maharashtra</p>
+
+<div class="socials">
+
+<a href="https://www.linkedin.com/in/mayur-andhale-8b67b622b/" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="mailto:mayurandhale397@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Mayur Andhale | AWS Cloud & DevOps Engineer
+</footer>
+
+<script>
+
+new Typed("#typing",{
+strings:[
+"AWS Cloud Engineer",
+"DevOps Engineer",
+"Linux Administrator",
+"Python Developer"
+],
+typeSpeed:80,
+backSpeed:40,
+loop:true
+});
+
+window.addEventListener("scroll",function(){
+
+let reveals=document.querySelectorAll(".reveal");
+
+reveals.forEach(function(el){
+
+let windowHeight=window.innerHeight;
+let top=el.getBoundingClientRect().top;
+
+if(top < windowHeight-100){
+el.classList.add("active");
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
